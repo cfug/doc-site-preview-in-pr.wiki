@@ -50,6 +50,6 @@ Welcome to the doc-site-preview-in-pr wiki!
 - replacedPath: "docs/"
 ```
 
-`uses: cfug/doc-site-preview-in-pr@v0.1` 指使用本脚步的 v0.1 版
+`uses: cfug/doc-site-preview-in-pr@v0.1` 指使用本脚本的 v0.1 版
 
 ... 发现了个 Bug ... 去修了先
