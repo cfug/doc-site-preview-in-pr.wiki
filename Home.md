@@ -28,11 +28,11 @@ Welcome to the doc-site-preview-in-pr wiki!
 - `expires` 指的是构建的页面失效时间
 - `projectId` 是 Firebase 项目 ID
 
-后面四个是本工具的新增功能：
-- showDetailedUrls: true 是开启 false 是关闭
-- fileExtensionFilter: html 对哪些文件后缀进行展示，可以设定多个 `"md, html, htm"`
-- originalPath: "_site/"
-- replacedPath: "/"
+后面四个是本脚本的新增功能：
+- `showDetailedUrls`: true 是开启 false 是关闭
+- `fileExtensionFilter`: html 对哪些文件后缀进行展示，可以设定多个 `"md, html, htm"`
+- `originalPath: "_site/"`
+- `replacedPath: "/"`
 
 本工具通过获取 PR 里文件更新的列表进行网页拼凑，
 而我们的构建工具一般会将 md 文件放在类似 'src/'、'docs/' 目录下，
