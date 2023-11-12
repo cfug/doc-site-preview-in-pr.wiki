@@ -42,7 +42,7 @@ Welcome to the doc-site-preview-in-pr wiki!
 `src/cookbook/testing/widget/scrolling.md`
 
 实际构建出的页面地址是:
-flutter.cn/docs/cookbook/testing/widget/scrolling
+`flutter.cn/docs/cookbook/testing/widget/scrolling`
 
 因此这里需要填入
 ```
