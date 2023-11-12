@@ -31,7 +31,6 @@ Welcome to the doc-site-preview-in-pr wiki!
 后面四个是本工具的新增功能：
 - showDetailedUrls: true 是开启 false 是关闭
 - fileExtensionFilter: html 对哪些文件后缀进行展示，可以设定多个 `"md, html, htm"`
-
 - originalPath: "_site/"
 - replacedPath: "/"
 
